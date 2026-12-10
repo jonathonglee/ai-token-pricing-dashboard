@@ -2,19 +2,19 @@
   {
     "provider": "OpenAI",
     "url": "https://developers.openai.com/api/docs/pricing",
-    "fetched_at_utc": "2026-12-08T23:31:23.048764+00:00",
+    "fetched_at_utc": "2026-12-10T02:58:12.158960+00:00",
     "status": "ok"
   },
   {
     "provider": "Google",
     "url": "https://ai.google.dev/gemini-api/docs/pricing",
-    "fetched_at_utc": "2026-12-08T23:31:23.660340+00:00",
+    "fetched_at_utc": "2026-12-10T02:58:12.994842+00:00",
     "status": "ok"
   },
   {
     "provider": "Anthropic",
     "url": "https://platform.claude.com/docs/en/about-claude/pricing",
-    "fetched_at_utc": "2026-12-08T23:31:24.103084+00:00",
+    "fetched_at_utc": "2026-12-10T02:58:13.360922+00:00",
     "status": "ok"
   }
 ]
